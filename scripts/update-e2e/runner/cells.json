@@ -86,6 +86,30 @@
    ]
   },
   {
+   "id": "win-click-from-2.0.5",
+   "platform": "windows",
+   "from": "2.0.5",
+   "path": "click",
+   "kind": "required",
+   "variants": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": "win-quit-from-2.0.5",
+   "platform": "windows",
+   "from": "2.0.5",
+   "path": "quit",
+   "kind": "required",
+   "variants": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
    "id": "win-lock",
    "platform": "windows",
    "from": "2.0.4",
@@ -257,6 +281,30 @@
    "id": "mac-quit-from-2.0.4",
    "platform": "macos",
    "from": "2.0.4",
+   "path": "quit",
+   "kind": "required",
+   "variants": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": "mac-click-from-2.0.5",
+   "platform": "macos",
+   "from": "2.0.5",
+   "path": "click",
+   "kind": "required",
+   "variants": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
+   "id": "mac-quit-from-2.0.5",
+   "platform": "macos",
+   "from": "2.0.5",
    "path": "quit",
    "kind": "required",
    "variants": [
