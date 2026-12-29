@@ -1,6 +1,6 @@
 {
   "format": "cc-from-versions/1",
-  "measured": "2026-11-20 from the public release listings (sizes, sha256 digests), each release's latest.yml / latest-mac.yml (sha512) and HTTP HEAD of the full installers; 2.0.5 added 2026-12-21 from its release's own files (downloaded; size, sha256 and sha512 computed; sha512 equal to its latest.yml / latest-mac.yml)",
+  "measured": "2026-11-20 from the public release listings (sizes, sha256 digests), each release's latest.yml / latest-mac.yml (sha512) and HTTP HEAD of the full installers; 2.0.5 added 2026-12-21 from its release's own files (downloaded; size, sha256 and sha512 computed; sha512 equal to its latest.yml / latest-mac.yml); 2.0.6 added 2026-12-26 the same way",
   "analyticsHosts": [
     "www.google-analytics.com",
     "region1.google-analytics.com"
@@ -130,6 +130,20 @@
         "sha256": "ce0cebc6fb9e7c3ca70a78a50d483b09c282563b53f4f48db0f2a58111c1da33",
         "sha512": "nJzOb25AnjwO91NxV+f3YG+W3zTOSr4AGwRYDuUdyGXRzFMm4rZburZTDwn+famOjlnZ5GJ7V8F/XrlvYAKaAg=="
       }
+    },
+    "2.0.6": {
+      "offer": "header-button",
+      "recipe": [
+        "full:windows-1.9.0",
+        "update:2.0.6"
+      ],
+      "update": {
+        "url": "https://github.com/CustodyComms/CustodyComms-release-binaries/releases/download/v2.0.6/CustodyComms-Setup-2.0.6-update.exe",
+        "name": "CustodyComms-Setup-2.0.6-update.exe",
+        "size": 171662408,
+        "sha256": "518d6462a1f857fa48cb886f41ede12b6a3e6b26c190970ce6f451cbd987e9cb",
+        "sha512": "uHpYhG+4CSu7nwpgwjqFz/j4T+XAPIizwBrM2C/j7Glltb827388gjLiJuYUaQutqG2oRnotBhXm6/Bb++ws+g=="
+      }
     }
   },
   "macos": {
@@ -214,6 +228,20 @@
         "size": 178903157,
         "sha256": "84a8ebe958329c3e4b117cde543dc3c19a0da3b5194d8c5b17b5d86ff600166a",
         "sha512": "Qi71HBNPKL4CdWd+4JesLY5p9s+TpYw0ir6ubOy2mz4mZW6J4r0q1CrPlvguP6RzCczMx58k3EhV66pt+QXEMg=="
+      }
+    },
+    "2.0.6": {
+      "offer": "header-button",
+      "recipe": [
+        "full:macos-1.9.0",
+        "zip:2.0.6"
+      ],
+      "update": {
+        "url": "https://github.com/CustodyComms/CustodyComms-release-binaries/releases/download/v2.0.6/CustodyComms-2.0.6-mac-arm64-update.zip",
+        "name": "CustodyComms-2.0.6-mac-arm64-update.zip",
+        "size": 179057820,
+        "sha256": "63420948a95e0836a40ae1c6de722fc073c59a86e655ec6f2f614e4071225a43",
+        "sha512": "waUTf7vMjY+AMDE46/e5xbfvypB+b19sjqj7Qae7XzgcIWImRM6F76XK8OiKchiulpKaLMjXAbiuI24WXhIJGg=="
       }
     }
   }
